@@ -1,0 +1,13 @@
+
+services:
+  cms-server:
+    build: .
+    container_name: cms-server
+    ports:
+      - "8082:9091"
+    networks:
+      - cms-server-net
+
+networks:
+  cms-server-net:
+    driver: bridge
