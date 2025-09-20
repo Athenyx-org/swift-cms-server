@@ -19,6 +19,7 @@ public class CmsController {
                 "</CmsResponse>";
 
         System.out.println("📤 CMS Server responding with XML:\n" + response);
+
         return response;
     }
 
